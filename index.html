@@ -20,7 +20,13 @@
 <link rel="alternate" hreflang="en" href="https://novvora.github.io/en.html">
 <link rel="alternate" hreflang="x-default" href="https://novvora.github.io/">
 <link rel="stylesheet" href="/lang.css">
-</head><body id="top">
+<style>
+.glass{position:relative;aspect-ratio:1;min-width:0}
+.glass img{display:block;width:100%;height:auto}
+.glass canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.glass button{position:absolute;right:3%;bottom:5%;width:44px;height:44px;border-radius:50%;border:1px solid #78462e;color:#ffab70;background:#140c08;font:16px Arial}
+.glass button:is(:hover,:focus-visible){color:white;border-color:#ff883c;outline:2px solid #ff883c}
+</style><script defer src="/crystal.js"></script></head><body id="top">
 <header><div class="wrap row">
 <a class="logo" href="#top" aria-label="نوورا، خانه"><img src="n.svg" alt=""><img class="word" src="wordmark.png" alt="NOVORA"></a>
 <nav id="nav"><a href="#top">خانه</a><a href="#work">نمونه‌کارها</a><a href="#services">خدمات</a><a href="#about">درباره نوورا</a></nav><a class="lang" lang="en" hreflang="en" href="/en.html">EN</a>
@@ -35,7 +41,7 @@
 <div class="actions"><a href="#work" class="pill primary">دیدن نمونه‌کارها <b>↓</b></a><div class="chooser"><button class="pill" id="serviceToggle" aria-expanded="false" aria-controls="serviceList">خدمات نوورا <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
 <div id="serviceList" hidden><a href="/web-app.html">طراحی وب‌سایت و اپلیکیشن</a><a href="/ai-video.html">تولید ویدیو و محتوای هوش مصنوعی</a><a href="/brand.html">نام‌گذاری و طراحی هویت برند</a><a href="#automation">دستیار هوشمند و اتوماسیون</a><a href="#analytics">تحلیل داده و هوش تجاری</a><a href="#marketing">بازاریابی دیجیتال و توسعه‌ی محتوا</a></div></div></div>
 <button class="advisorStart"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.6 5.4L8 16l2.6-5.4z"/></svg>مشاور انتخاب خدمات <span>۳ سؤال کوتاه</span></button>
-</div><img class="glass" alt="" width="1254" height="1254" src="hero.png" fetchpriority="high">
+</div><div class="glass"><img alt="" width="1254" height="1254" src="/hero.webp" fetchpriority="high"><canvas hidden aria-hidden="true"></canvas><button type="button" hidden aria-label="مکث حرکت نور" data-pause="مکث حرکت نور" data-play="ادامه حرکت نور">Ⅱ</button></div>
 </section>
 <section class="wrap section" id="work">
 <div class="heading"><h2>نمونه‌کارهای منتخب</h2><span>SELECTED WORK</span></div>
