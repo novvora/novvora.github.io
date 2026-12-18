@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://novvora.github.io/sitemap.xml
