@@ -1,0 +1,22 @@
+.lang{display:inline-flex;justify-content:center;align-items:center;min-height:36px;min-width:42px;padding:3px 10px;border-radius:24px;border:1px solid #555;background:#151515;font:600 14px/1.5 v,sans-serif}
+.lang:hover,.lang:focus-visible{border-color:var(--o)}
+html[lang=en] body{font-family:Arial,sans-serif;line-height:1.55}
+html[lang=en] p{line-height:1.68}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
+html[lang=en] .intro h1{font-size:clamp(38px,5vw,72px);margin:22px 0}
+html[lang=en] .intro em{display:block}
+html[lang=en] .intro .advisorStart:after{content:'→'}
+html[lang=en] .advisorStart span,html[lang=en] .advisor .answer{padding-right:0;border-right:0;padding-left:10px;border-left:1px solid var(--o)}
+html[lang=en] .options button{text-align:left}
+html[lang=en] .advisor :is(select,textarea){font-family:Arial,sans-serif}
+html[lang=en] .heading span{white-space:nowrap}
+html[lang=en] #contact h2{margin-bottom:18px}
+html[lang=en] .feature h1{margin-bottom:18px}
+@media(min-width:761px){html[lang=en] #serviceList{right:auto;left:0}html[lang=en] .intro{padding:38px 0}}
+@media(max-width:900px){header nav{gap:14px}header .row{gap:8px}header .logo .word{width:96px}}
+@media(max-width:760px){html[lang=en] .contact{margin-left:auto;margin-right:0}html[lang=en] .intro h1{font-size:clamp(32px,9vw,56px)}html[lang=en] .heading span{display:none}html[lang=en] footer{flex-wrap:wrap;gap:12px}.lang{min-width:34px;padding:2px 6px;font-size:13px}html[lang=en] .actions .pill{padding:10px 12px}html[lang=en] .intro .advisorStart{gap:7px;font-size:14px}html[lang=en] .intro .actions{gap:6px}html[lang=en] .advisor .send .pill{font-size:13px;padding:8px}}
+@media(max-width:380px){header .logo .word{width:78px}header .logo{gap:4px}header .contact{padding:6px 8px}html[lang=en] .intro .actions .pill{font-size:13px;padding:10px 8px}}
+html[lang=en] main{overflow-wrap:anywhere}
+html[lang=en] .grid>*{min-width:0}
+@media(max-width:350px){header .row{gap:5px}header .logo .word{width:72px}header .contact{gap:3px}html[lang=en] .intro .advisorStart{padding-inline:7px}}
+details .more+.more{margin-inline-start:12px}

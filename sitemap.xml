@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://novvora.github.io/</loc></url>
-<url><loc>https://novvora.github.io/ai-video.html</loc></url>
-<url><loc>https://novvora.github.io/brand.html</loc></url>
+<url><loc>https://novvora.github.io/en.html</loc></url>
 <url><loc>https://novvora.github.io/web-app.html</loc></url>
+<url><loc>https://novvora.github.io/en-web-app.html</loc></url>
+<url><loc>https://novvora.github.io/ai-video.html</loc></url>
+<url><loc>https://novvora.github.io/en-ai-video.html</loc></url>
+<url><loc>https://novvora.github.io/brand.html</loc></url>
+<url><loc>https://novvora.github.io/en-brand.html</loc></url>
 </urlset>
